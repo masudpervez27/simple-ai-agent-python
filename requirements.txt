@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+jinja2
+pydantic
+langchain
+langchain-openai
+langgraph
+python-dotenv
